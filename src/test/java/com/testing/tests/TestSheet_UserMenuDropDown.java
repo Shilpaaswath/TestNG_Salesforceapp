@@ -125,7 +125,12 @@ public class TestSheet_UserMenuDropDown extends BaseTest_Salesforce {
 		usermenu.myprofile();
 		usermenu.movetomoderator();
 		usermenu.addphoto();
-		String photopath = "C:\\TECKARCH\\photo.png";
+		String photopath = System.getProperty("user.dir") 
+		        + File.separator + "src" 
+		        + File.separator + "test" 
+		        + File.separator + "resources" 
+		        + File.separator + "testdata" 
+		        + File.separator + "photo.png";
 	    usermenu.uploadphoto(photopath);
 	    usermenu.submitphoto();
 	    
@@ -163,8 +168,10 @@ public class TestSheet_UserMenuDropDown extends BaseTest_Salesforce {
 		usermenu.personalinfo();
 		usermenu.loginhistory();
 		usermenu.downloadloginhistory();
+		
+		String downloadfolder = System.getProperty("user.home")+File.separator+"Downloads";
 
-		File folder = new File("C:\\Users\\govin\\Downloads");
+		File folder = new File(downloadfolder);
 		File[] files = folder.listFiles();
 		for (File file : files)
 		{
