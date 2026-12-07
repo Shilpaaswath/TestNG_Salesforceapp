@@ -1,0 +1,33 @@
+
+
+<suite name="SalesForce_Smoke_Suite">
+   <listeners>
+      <listener  class-name="com.testng.listeners.TestListener"> 
+
+     </listener>
+
+
+
+
+   </listeners>
+
+
+    <test name="RegressionTests">
+    <groups>
+       <run>
+          <include name="regression"/>
+      </run>
+    
+    </groups>
+ 
+    <classes>
+     <class name="com.testing.tests.Testsheet_SFDC_Login"/>
+     <class name="com.testing.tests.TestSheet_UserMenuDropDown"/>
+          
+           
+          
+    </classes>
+
+    </test>
+
+</suite>

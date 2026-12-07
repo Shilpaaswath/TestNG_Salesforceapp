@@ -1,0 +1,24 @@
+
+
+<suite name="SalesForce_Smoke_Suite">
+
+
+    <test name="SmokeTests">
+    <groups>
+       <run>
+          <include name="smoke"/>
+      </run>
+    
+    </groups>
+ 
+    <classes>
+     <class name="com.testing.tests.Testsheet_SFDC_Login"/>
+     <!--<class name="com.testing.tests.TestSheet_UserMenuDropDown"/>-->
+          
+           
+          
+    </classes>
+
+    </test>
+
+</suite>

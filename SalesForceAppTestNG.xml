@@ -1,0 +1,33 @@
+
+
+<suite name="SalesForceApp_testsuite">
+   <listeners>
+      <listener  class-name="com.testng.listeners.TestListener"> 
+
+     </listener>
+
+
+
+
+   </listeners>
+
+
+
+    <test name="SalesForceAppAppTests">
+ 
+        <classes>
+            <class name="com.testing.tests.Testsheet_SFDC_Login"/>
+           <class name="com.testing.tests.TestSheet_UserMenuDropDown"/>
+           <class name="com.testing.tests.TestSheet_CreateAccount"/>
+           <class name="com.testing.tests.TestSheet_Oppurtunity"/>
+           <class name="com.testing.tests.TestSheet_Leads"/>
+            <class name="com.testing.tests.TestSheet_CreateContacts"/>
+           <class name="com.testing.tests.TestSheet_RandomScenarios"/>
+          
+           
+          
+        </classes>
+
+    </test>
+
+</suite>
