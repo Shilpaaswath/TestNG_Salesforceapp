@@ -97,7 +97,12 @@ public class TestSheet_UserMenuDropDown extends BaseTest_Salesforce {
 		
 		usermenu.file();
 		usermenu.chatterUploadFileAction();
-		String filepath = "C:\\TECKARCH\\Salesforcetext1.txt";
+		String filepath = System.getProperty("user.dir") 
+		        + File.separator + "src" 
+		        + File.separator + "test" 
+		        + File.separator + "resources" 
+		        + File.separator + "testdata" 
+		        + File.separator + "Salesforcetext1.txt";
 		usermenu.chatterFile(filepath);
 		usermenu.publishersharebutton();
 		//Assert.assertTrue(usermenu.imgcreatepreviewdisplayed(),"Image of File Exists");
