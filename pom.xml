@@ -43,7 +43,7 @@
         <version>3.5.2</version>
         <configuration>
           <suiteXmlFiles>
-            <suiteXmlFile>FireBaseAppTestNG.xml</suiteXmlFile>
+            <suiteXmlFile>SalesForceAppTestNG.xml</suiteXmlFile>
           </suiteXmlFiles>
         </configuration>
       </plugin>
