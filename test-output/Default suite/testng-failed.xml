@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.testing.tests.TestSheet_CreateContacts">
+      <class name="com.testing.tests.Testsheet_SFDC_Login">
         <methods>
-          <include name="tc29__Contactsincontactpage"/>
-          <include name="teardown"/>
+          <include name="tc2_Login_To_SalesForce_2"/>
           <include name="test_Launchsalesforcebrowser"/>
+          <include name="teardown"/>
         </methods>
-      </class> <!-- com.testing.tests.TestSheet_CreateContacts -->
+      </class> <!-- com.testing.tests.Testsheet_SFDC_Login -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
