@@ -3,7 +3,7 @@
 <suite name="SalesForceApp_testsuite">
    <listeners>
       <listener  class-name="com.testng.listeners.TestListener">
-      <listener class-name="com.testng.listeners.RetryListener"/>
+      <listener class-name="com.testng.listeners.RetryAnalyzer"/>
 
      </listener>
 
