@@ -27,4 +27,9 @@ public class ScreenshotUtility {
 		}
 		
 	}
+	
+	 // New method: returns Base64 string for ExtentReports 5 Spark HTML embedding
+    public static String getBase64Screenshot(WebDriver driver) {
+        return ((TakesScreenshot) driver).getScreenshotAs(OutputType.BASE64);
+    }
 }

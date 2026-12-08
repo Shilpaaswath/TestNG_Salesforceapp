@@ -71,4 +71,7 @@ public class BaseTest_Salesforce {
 		}
 	}
 
+	public WebDriver getDriver() {
+	    return driver;
+	}
 }
