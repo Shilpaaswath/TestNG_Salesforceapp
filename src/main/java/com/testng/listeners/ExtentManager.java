@@ -18,7 +18,7 @@ public class ExtentManager {
  	static Date currentDate = new Date();
   	static String timestamp = new SimpleDateFormat("yyyy-MM-dd HH-mm-ss").format(currentDate);
   	
-    private static String reportFileName = "Tekarch" +timestamp+ ".html";
+    private static String reportFileName = "Tekarch_ExtentReport.html";
     private static String fileSeperator = System.getProperty("file.separator");
     private static String reportFilepath = System.getProperty("user.dir") +fileSeperator+ "ExtentReport";
     private static String reportFileLocation =  reportFilepath +fileSeperator+ reportFileName;
