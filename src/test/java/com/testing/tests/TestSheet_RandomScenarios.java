@@ -32,7 +32,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 	RandomScen_page random;
 	Contacts_Page contacts;
 	
-	@BeforeMethod
+	@BeforeMethod(alwaysRun = true)
 	public void test_Launchsalesforcebrowser()
 	{
 		driver = opensalesforceappbrowser();

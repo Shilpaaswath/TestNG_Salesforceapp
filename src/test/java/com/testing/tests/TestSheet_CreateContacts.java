@@ -26,7 +26,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 	Oppurtunity_Page opportunity;
 	
 	
-	@BeforeMethod
+	@BeforeMethod(alwaysRun = true)
 	public void test_Launchsalesforcebrowser()
 	{
 		driver = opensalesforceappbrowser();

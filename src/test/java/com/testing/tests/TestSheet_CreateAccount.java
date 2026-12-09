@@ -26,7 +26,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 		Account_Page createaccount;
 		String viewnameentered;
 		
-		@BeforeMethod
+		@BeforeMethod(alwaysRun = true)
 		public void test_Launchsalesforcebrowser()
 		{
 			driver = opensalesforceappbrowser();

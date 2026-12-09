@@ -27,7 +27,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 			Leads_Page leadpage;
 			String viewnameentered;
 			
-			@BeforeMethod
+			@BeforeMethod(alwaysRun = true)
 			public void test_Launchsalesforcebrowser()
 			{
 				driver = opensalesforceappbrowser();
