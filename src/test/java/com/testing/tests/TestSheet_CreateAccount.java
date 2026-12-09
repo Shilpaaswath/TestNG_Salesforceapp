@@ -39,7 +39,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 			
 		}
 		
-		@Test
+		@Test(groups = {"smoke","regression"})
 		public void tc10_CreateAccount()
 		{
 			
@@ -64,7 +64,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 			
 		}
 		
-		@Test
+		@Test(groups = {"smoke","regression"})
 		public void tc11_CreateNewView()
 		{
 			
@@ -86,7 +86,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 			
 		}
 		
-		@Test(dependsOnMethods = "tc11_CreateNewView")
+		@Test(groups = {"regression"},dependsOnMethods = "tc11_CreateNewView")
 		public void tc12_EditView()
 		{
 			String username = property.getproperty("username");
@@ -115,7 +115,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 			
 		}
 		
-		@Test
+		@Test(groups = {"regression"})
 		public void tc13_MergeAccounts()
 		{
 			String username = property.getproperty("username");
@@ -140,7 +140,7 @@ public class TestSheet_CreateAccount extends BaseTest_Salesforce {
 		   
 		}
 		
-		@Test
+		@Test(groups = {"regression"})
 		public void tc14_CreateAccountReport()
 		{
 			String username = property.getproperty("username");

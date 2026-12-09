@@ -41,7 +41,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"smoke","regression"})
 			public void tc20_LeadsTab()
 			{
 				String username = property.getproperty("username");
@@ -57,7 +57,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			public void tc21_LeadsSelectView()
 			{
 				String username = property.getproperty("username");
@@ -79,7 +79,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			public void tc22_DefaultView()
 			{
 				String username = property.getproperty("username");
@@ -109,7 +109,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			public void tc23_TodaysLeadWork()
 			{
 				String username = property.getproperty("username");
@@ -130,7 +130,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			public void tc24_LeadsNewbutton()
 			{
 				String username = property.getproperty("username");
@@ -149,14 +149,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				leadpage.clicksave();
 				String NewLeadpage =  leadpage.getpagename();
 				Assert.assertEquals( NewLeadpage, "LeadLastName", "The Displayed page is not correct");
-				System.out.println("New Leadpage created  is displayed");	
-
-				
-				
-				
-				
-				
-				
+				System.out.println("New Leadpage created  is displayed");			
 				
 			}
 			

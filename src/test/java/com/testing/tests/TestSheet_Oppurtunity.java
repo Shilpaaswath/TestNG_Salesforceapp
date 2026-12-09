@@ -39,7 +39,7 @@ public class TestSheet_Oppurtunity extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			
 			public void tc15_oppurtunitiesdropdown()
 			{
@@ -73,7 +73,7 @@ public class TestSheet_Oppurtunity extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"smoke","regression"})
 			public void tc16_CreatenewOpty()
 			{
 				String username = property.getproperty("username");
@@ -98,7 +98,7 @@ public class TestSheet_Oppurtunity extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test
+			@Test(groups = {"regression"})
 			
 			public void tc17_Opportunitypipelinereport()
 			{
@@ -122,7 +122,7 @@ public class TestSheet_Oppurtunity extends BaseTest_Salesforce {
 			}
 			
 			
-		    @Test
+		    @Test(groups = {"regression"})
 			
 			public void tc18_TestStuckOpportunitiesReport()
 			{
@@ -145,7 +145,7 @@ public class TestSheet_Oppurtunity extends BaseTest_Salesforce {
 				
 			}
 		    
-		    @Test
+		    @Test(groups = {"regression"})
 			public void tc19_Testquarterlysummaryreport()
 			{
 				String username = property.getproperty("username");

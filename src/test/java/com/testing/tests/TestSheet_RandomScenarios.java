@@ -47,7 +47,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc33_VerifyNameDisplay()
 	{
 		String username = property.getproperty("username");
@@ -75,7 +75,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc34_EditLastNameUpdate()
 	{
 		String username = property.getproperty("username");
@@ -120,7 +120,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 		
 		
 	}
-	@Test
+	@Test(groups = {"regression"})
 	public void tc35_TabCustomization()
 	{
 		String username = property.getproperty("username");
@@ -162,7 +162,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 		
 		
 	}
-	@Test
+	@Test(groups = {"smoke","regression"})
 	public void tc36_BlockEventCalendar()
 	{
 		String username = property.getproperty("username");
@@ -210,7 +210,7 @@ public class TestSheet_RandomScenarios extends BaseTest_Salesforce{
 		
 		
 	}
-	@Test
+	@Test(groups = {"regression"})
 	public void tc37_BlockEventCalendarWeekly()
 	{
 		String username = property.getproperty("username");

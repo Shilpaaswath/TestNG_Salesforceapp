@@ -45,6 +45,7 @@
           <suiteXmlFiles>
             <suiteXmlFile>SalesForceAppTestNG.xml</suiteXmlFile>
           </suiteXmlFiles>
+          <groups>${groups}</groups>
         </configuration>
       </plugin>
     </plugins>

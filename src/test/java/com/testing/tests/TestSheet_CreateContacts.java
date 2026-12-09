@@ -41,7 +41,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"smoke","regression"})
 	public void tc25_CreateNewContact()
 	{
 		String username = property.getproperty("username");
@@ -64,7 +64,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc26__Newviewincontacts()
 	{
 		String username = property.getproperty("username");
@@ -87,7 +87,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 	
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc27__Recentlycreatedcontact()
 	{
 		String username = property.getproperty("username");
@@ -103,7 +103,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc28__MyContacts()
 	{
 		String username = property.getproperty("username");
@@ -122,7 +122,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc29__Contactsincontactpage()
 	{
 		String username = property.getproperty("username");
@@ -139,7 +139,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc30__Errormessageinviewpage()
 	{
 		String username = property.getproperty("username");
@@ -164,7 +164,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc31_Cancelnewview()
 	{
 		String username = property.getproperty("username");
@@ -192,7 +192,7 @@ public class TestSheet_CreateContacts extends BaseTest_Salesforce {
 		
 	}
 	
-	@Test
+	@Test(groups = {"regression"})
 	public void tc32_ContactSaveandNew()
 	{
 		String username = property.getproperty("username");
