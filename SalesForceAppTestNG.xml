@@ -19,11 +19,11 @@
         <classes>
             <class name="com.testing.tests.Testsheet_SFDC_Login"/>
             <class name="com.testing.tests.TestSheet_UserMenuDropDown"/>
-             <!--<class name="com.testing.tests.TestSheet_CreateAccount"/>
+             <class name="com.testing.tests.TestSheet_CreateAccount"/>
            <class name="com.testing.tests.TestSheet_Oppurtunity"/>
            <class name="com.testing.tests.TestSheet_Leads"/>
             <class name="com.testing.tests.TestSheet_CreateContacts"/>
-           <class name="com.testing.tests.TestSheet_RandomScenarios"/>-->
+           <class name="com.testing.tests.TestSheet_RandomScenarios"/>
           
            
           
