@@ -41,7 +41,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test(groups = {"smoke","regression"})
+			@Test(groups = {"smoke","regression","leads"})
 			public void tc20_LeadsTab()
 			{
 				String username = property.getproperty("username");
@@ -57,7 +57,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test(groups = {"regression"})
+			@Test(groups = {"regression","leads"})
 			public void tc21_LeadsSelectView()
 			{
 				String username = property.getproperty("username");
@@ -79,7 +79,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test(groups = {"regression"})
+			@Test(groups = {"regression","leads"})
 			public void tc22_DefaultView()
 			{
 				String username = property.getproperty("username");
@@ -109,7 +109,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test(groups = {"regression"})
+			@Test(groups = {"regression","leads"})
 			public void tc23_TodaysLeadWork()
 			{
 				String username = property.getproperty("username");
@@ -130,7 +130,7 @@ public class TestSheet_Leads extends BaseTest_Salesforce {
 				
 			}
 			
-			@Test(groups = {"regression"})
+			@Test(groups = {"regression","leads"})
 			public void tc24_LeadsNewbutton()
 			{
 				String username = property.getproperty("username");
