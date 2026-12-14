@@ -4,6 +4,8 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 
 import com.testing.utilities.PropertiesFile;
 
@@ -18,7 +20,34 @@ public class BaseTest_Salesforce {
 	{
 		if(driver==null)
 		{
-		ChromeOptions options = new ChromeOptions();
+			
+			String browser = System.getProperty("browser", "chrome");
+			
+			if (browser.equalsIgnoreCase("edge")) {
+                EdgeOptions edgeOptions = new EdgeOptions();
+                WebDriverManager.edgedriver().setup();
+                driver = new EdgeDriver(edgeOptions);
+            } else {
+                ChromeOptions options = new ChromeOptions();
+                options.addArguments("--user-data-dir=C:\\SalesforceAutomationnew\\ChromeProfile");
+                WebDriverManager.chromedriver().setup();
+                driver = new ChromeDriver(options);
+            }
+
+            driver.manage().deleteAllCookies();
+
+            String applicationurl = property.getproperty("url");
+            driver.get(applicationurl);
+            driver.manage().window().maximize();
+			
+			
+			
+			
+			
+			
+			//old code 
+			
+	/*	ChromeOptions options = new ChromeOptions();
 
 		options.addArguments(
 		    "--user-data-dir=C:\\SalesforceAutomationnew\\ChromeProfile");
@@ -31,33 +60,14 @@ public class BaseTest_Salesforce {
 		String applicationurl = property.getproperty("url");
 		
 		driver.get(applicationurl);
-		driver.manage().window().maximize();
+		driver.manage().window().maximize();*/
 		
 		}
 		
 		return driver;
 		
 	}
-	
-	/*public WebDriver nooptions_opensalesforceappbrowser()
-	{
-		if(driver==null)
-		{
-	
-		WebDriverManager.chromedriver().setup();
 
-		driver = new ChromeDriver();
-		
-		String applicationurl = property.getproperty("url");
-		
-		driver.get(applicationurl);
-		driver.manage().window().maximize();
-		
-		}
-		
-		return driver;
-		
-	}*/
 	
 	
 	
