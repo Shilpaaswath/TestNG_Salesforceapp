@@ -25,7 +25,7 @@ public class BaseTest_Salesforce {
 			
 			if (browser.equalsIgnoreCase("edge")) {
                 EdgeOptions edgeOptions = new EdgeOptions();
-                WebDriverManager.edgedriver().setup();
+                //WebDriverManager.edgedriver().setup();
                 driver = new EdgeDriver(edgeOptions);
             } else {
                 ChromeOptions options = new ChromeOptions();
